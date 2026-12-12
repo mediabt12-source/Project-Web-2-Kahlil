@@ -122,7 +122,7 @@
     height: 240px;
 
     border-radius: 100%;
-    background-image: url(Gambar/foto1.jpg);
+    background-image: url(foto1.jpg);
     background-size: cover;
     background-repeat: no-repeat;
   }
