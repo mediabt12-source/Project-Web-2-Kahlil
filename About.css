@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Background */
+@media (max-width: 480px) {
+  body {
+    background-image: url(Gambar/background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+  }
+
+  /* Container utama */
+  .container {
+    width: 100%;
+    height: 75px;
+    background-color: #01193F;
+    display: flex;
+    align-items: center;
+  }
+
+  /* Logo dan nama */
+  .kotak-kiri {
+    margin-left: 5px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .kotak-kiri {
+    width: 55px;
+  }
+
+  .p1 {
+    color: white;
+  }
+
+  span {
+    color: #4AC7F3;
+  }
+
+  /* Navbar */
+  .navbar {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+    height: 100%;
+    padding-right: 15px;
+  }
+
+  /* Checkbox */
+  #menu {
+    display: none;
+  }
+
+  /* Hamburger */
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+  }
+
+  .hamburger span {
+    width: 24px;
+    height: 3px;
+    background: white;
+    border-radius: 5px;
+  }
+
+  /* Link navigasi */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 150px;
+    padding: 18px;
+    gap: 20px;
+    list-style: none;
+    background: #01193F;
+  }
+
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+  }
+
+  a:hover {
+    color: red;
+  }
+
+  /* Membuka menu */
+  #menu:checked~.nav-links {
+    display: flex;
+  }
+
+  .head1 {
+    color: #01193F;
+    margin-top: 30px;
+  }
+
+  .garis {
+    width: 85px;
+    border-bottom: 5px solid #4AC7F3;
+    border-radius: 50px;
+    margin: 7px auto;
+  }
+
+  .kotak1 {
+    margin: auto;
+    margin-top: 24px;
+    width: 240px;
+    height: 240px;
+
+    border-radius: 100%;
+    background-image: url(Gambar/foto1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+
+  .p2 {
+    margin-top: 20px;
+    color: #01193F;
+    line-height: 23px;
+    text-align: center;
+  }
+
+  .kotak2 {
+    margin-top: 30px;
+    margin-left: 25px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+  }
+
+  h2 {
+    color: #01193F;
+  }
+
+  .kotak3 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .same {
+    background-color: #A9C9EA;
+
+    padding: 10px;
+    border-radius: 50px;
+    margin-top: 20px;
+    margin-left: 25px;
+  }
+}

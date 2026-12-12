@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Background */
+@media (max-width: 480px) {
+  body {
+    background-image: url(Gambar/background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+  }
+
+  /* Container utama */
+  .container {
+    width: 100%;
+    height: 75px;
+    background-color: #01193F;
+    display: flex;
+    align-items: center;
+  }
+
+  /* Logo dan nama */
+  .kotak-kiri {
+    margin-left: 5px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .kotak-kiri {
+    width: 55px;
+  }
+
+  .p1 {
+    color: white;
+  }
+
+  span {
+    color: #4AC7F3;
+  }
+
+  /* Navbar */
+  .navbar {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+    height: 100%;
+    padding-right: 15px;
+  }
+
+  /* Checkbox */
+  #menu {
+    display: none;
+  }
+
+  /* Hamburger */
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+  }
+
+  .hamburger span {
+    width: 24px;
+    height: 3px;
+    background: white;
+    border-radius: 5px;
+  }
+
+  /* Link navigasi */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 150px;
+    padding: 18px;
+    gap: 20px;
+    list-style: none;
+    background: #01193F;
+  }
+
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+  }
+  a:hover {
+    color: red;
+  }
+
+  /* Membuka menu */
+  #menu:checked~.nav-links {
+    display: flex;
+  }
+  .head1 {
+    color: #01193F;
+    margin-top: 100px;
+    margin-left: 20px;
+    font-size: 50px;
+  }
+  span {
+    color: hwb(201 12% 16%);
+  }
+  .p2 {
+    margin-left: 20px;
+    margin-top: 10px;
+    font-size: 20px;
+    color: #01193F;
+  }
+  .p3 {
+    margin-left: 20px;
+    color: #01193F;
+    margin-top: 30px;
+  }
+  .link1 {
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 50px;
+    background-color: #4AC7F3;
+    color: white;
+    display: inline-block;
+    margin-top: 30px;
+    margin-left: 20px;
+  }
+}

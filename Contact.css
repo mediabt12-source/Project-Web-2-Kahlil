@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Background */
+@media (max-width: 480px) {
+  body {
+    background-image: url(Gambar/background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+  }
+
+  /* Container utama */
+  .container {
+    width: 100%;
+    height: 75px;
+    background-color: #01193F;
+    display: flex;
+    align-items: center;
+  }
+
+  /* Logo dan nama */
+  .kotak-kiri {
+    margin-left: 5px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .kotak-kiri {
+    width: 55px;
+  }
+
+  .p1 {
+    color: white;
+  }
+
+  span {
+    color: #4AC7F3;
+  }
+
+  /* Navbar */
+  .navbar {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+    height: 100%;
+    padding-right: 15px;
+  }
+
+  /* Checkbox */
+  #menu {
+    display: none;
+  }
+
+  /* Hamburger */
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+  }
+
+  .hamburger span {
+    width: 24px;
+    height: 3px;
+    background: white;
+    border-radius: 5px;
+  }
+
+  /* Link navigasi */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 150px;
+    padding: 18px;
+    gap: 20px;
+    list-style: none;
+    background: #01193F;
+  }
+
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+  }
+
+  a:hover {
+    color: red;
+  }
+
+  /* Membuka menu */
+  #menu:checked~.nav-links {
+    display: flex;
+  }
+
+  .contact-container {
+    width: 85%;
+    margin: auto;
+    padding: 20px 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-container h2 {
+    font-size: 27px;
+    color: #102443;
+    margin-bottom: 25px;
+  }
+
+  .contact-desc {
+    font-size: 14px;
+    color: #26364A;
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 20px;
+  }
+
+  .contact-item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    background-color: #FFFFFF;
+    border: 1px solid #E2EAF3;
+    border-radius: 18px;
+
+    padding: 10px;
+    margin-bottom: 10px;
+
+    box-sizing: border-box;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  }
+
+  .contact-icon {
+    width: 48px;
+    height: 45px;
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 30px;
+  }
+
+  .email {
+    color: #1689D5;
+  }
+
+  .instagram {
+    color: #D62976;
+  }
+
+  .whatsapp {
+    color: #20B85A;
+  }
+
+  .contact-info h3 {
+    font-size: 15px;
+    color: #102443;
+    margin-bottom: 3px;
+  }
+
+  .contact-info p {
+    font-size: 13px;
+    color: #333333;
+  }
+
+  .social-media {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 15px;
+  }
+
+  .social-media a {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #102443;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+  }
+}
